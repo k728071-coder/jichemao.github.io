@@ -1,0 +1,71 @@
+/* 全站共用導覽列：沿用原始首頁的樣式。 */
+nav {
+  --cream: #F9F5EC;
+  --warm-white: #FDFAF4;
+  --gold: #C8A84B;
+  --gold-dark: #8B6E2A;
+  --ink: #2A2016;
+  --ink-mid: #5C4D35;
+  --border: rgba(139,110,42,0.18);
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+  font-weight: 300;
+}
+nav, nav *, nav *::before, nav *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(249,245,236,0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 0.5px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw;
+    height: 64px;
+  }
+  .nav-logo {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 17px; font-weight: 500; letter-spacing: 0.12em;
+    color: var(--ink); text-decoration: none;
+  }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 2rem; }
+  .nav-links a {
+    font-size: 13px; letter-spacing: 0.08em;
+    color: var(--ink-mid); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-dark); }
+ 
+  /* hamburger */
+  .nav-toggle {
+    display: none; flex-direction: column; gap: 5px;
+    background: none; border: none; cursor: pointer; padding: 4px;
+  }
+  .nav-toggle span {
+    display: block; width: 22px; height: 0.5px;
+    background: var(--ink-mid); transition: all 0.3s;
+  }
+ 
+
+.nav-links a[aria-current] { color: var(--gold-dark); }
+
+@media (max-width: 768px) {
+    nav { padding: 0 5vw; }
+    .nav-links { display: none; }
+    .nav-links.open {
+      display: flex; flex-direction: column;
+      position: fixed; top: 64px; left: 0; right: 0;
+      background: rgba(249,245,236,0.97);
+      padding: 2rem 5vw;
+      border-bottom: 0.5px solid var(--border);
+      gap: 1.5rem; z-index: 99;
+    }
+    .nav-toggle { display: flex; }
+}

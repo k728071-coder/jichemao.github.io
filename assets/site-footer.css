@@ -1,0 +1,60 @@
+/* 全站共用頁尾：取自原始 index.html 的 FOOTER 樣式。 */
+body > footer[role="contentinfo"] {
+  --ink: #2A2016;
+  --warm-white: #FDFAF4;
+  --gold: #C8A84B;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--ink);
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+body > footer[role="contentinfo"],
+body > footer[role="contentinfo"] *,
+body > footer[role="contentinfo"] *::before,
+body > footer[role="contentinfo"] *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body > footer[role="contentinfo"] {
+  background: var(--ink);
+  border-top: 0.5px solid rgba(200,168,75,0.15);
+  padding: 60px 5vw 40px;
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 1.5rem;
+}
+
+body > footer[role="contentinfo"] .footer-logo {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 20px; font-weight: 400; letter-spacing: 0.2em;
+  color: var(--warm-white);
+}
+
+body > footer[role="contentinfo"] .footer-logo span { color: var(--gold); }
+
+body > footer[role="contentinfo"] .footer-tagline {
+  font-size: 12px; letter-spacing: 0.2em;
+  color: rgba(253,250,244,0.35);
+}
+
+body > footer[role="contentinfo"] .footer-divider {
+  width: 28px; height: 0.5px;
+  background: rgba(200,168,75,0.3);
+}
+
+body > footer[role="contentinfo"] .footer-info {
+  font-size: 12px; color: rgba(253,250,244,0.4);
+  line-height: 2.2; letter-spacing: 0.06em;
+  font-style: normal;
+}
+
+body > footer[role="contentinfo"] .footer-copy {
+  font-size: 10px; color: rgba(253,250,244,0.2);
+  letter-spacing: 0.1em; margin-top: 1rem;
+}
