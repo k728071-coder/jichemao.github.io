@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>餐桌拾光｜南投水里無菜單料理・機車貓聯盟</title>
+    <meta name="description" content="收藏機車貓聯盟的料理影片、餐桌故事與風味紀錄，認識南投水里的預約制無菜單料理。">
+    <link rel="canonical" href="https://jichemao.com/table-stories/table-stories.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="餐桌拾光｜南投水里無菜單料理・機車貓聯盟">
+    <meta property="og:description" content="收藏機車貓聯盟的料理影片、餐桌故事與風味紀錄，認識南投水里的預約制無菜單料理。">
+    <meta property="og:url" content="https://jichemao.com/table-stories/table-stories.html">
+    <meta property="og:image" content="https://jichemao.com/images/photo1.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="../assets/site-nav.css">
+    <link rel="stylesheet" href="../assets/site-footer.css">
+    <script defer src="../assets/site-nav.js"></script>
+    <script defer src="assets/videos.js"></script>
+    <script defer src="assets/main.js"></script>
+  </head>
+  <body>
+    <nav role="navigation" aria-label="主選單">
+      <a href="../index.html#top" class="nav-logo">機車貓<span>聯盟</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html#about" onclick="closeMenu()">關於我們</a>
+        <a href="../index.html#menu" onclick="closeMenu()">用餐時段</a>
+        <a href="../index.html#info" onclick="closeMenu()">餐廳資訊</a>
+        <a href="table-stories.html" aria-current="page" onclick="closeMenu()">餐桌拾光</a>
+        <a href="../index.html#reservation" onclick="closeMenu()">預約</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-controls="nav-links" aria-label="開啟選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <main id="top">
+      <section class="hero">
+        <div class="intro">
+          <span class="eyebrow">SHUILI, NANTOU · JICHEMAO</span>
+          <h1>餐桌拾光</h1>
+          <div class="en">Table Memories.</div>
+          <p class="lead">每一次相聚都值得收藏。</p>
+          <p class="desc">從廚房到餐桌，收藏曾經上桌的美好。這裡有料理影片、風味故事，還有機車貓想與你分享的每一餐。</p>
+        </div>
+        <div class="heroimg">
+          <img src="https://jichemao.com/images/photo1.jpg" alt="機車貓聯盟的餐桌布置" fetchpriority="high">
+          <span class="herocaption">水里小鎮的一張餐桌</span>
+        </div>
+      </section>
+      <section class="main" id="stories">
+        <div class="sectionhead">
+          <div>
+            <span class="eyebrow">THE COLLECTION</span>
+            <h2>餐桌上的每一頁</h2>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="文章分類">
+          <button type="button" data-filter="全部" aria-pressed="true">全部</button>
+          <button type="button" data-filter="聚餐提案" aria-pressed="false">聚餐提案</button>
+          <button type="button" data-filter="餐敘拾光" aria-pressed="false">餐敘拾光</button>
+          <button type="button" data-filter="主廚故事" aria-pressed="false">主廚故事</button>
+        </div>
+        <p id="filter-status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+        <div class="cards">
+          <article class="card" data-category="聚餐提案">
+            <a class="cover" href="winter-private-dining.html" aria-label="閱讀：留一個晚上給重要的人">
+              <img src="assets/winter-private-dining.webp" alt="機車貓主廚在木質工作檯前準備多份料理" loading="lazy">
+              <span class="tag">聚餐提案</span>
+            </a>
+            <div class="cardcontent">
+              <time class="num" datetime="2026-11-30">2026.11.30</time>
+              <h3><a href="winter-private-dining.html">留一個晚上給重要的人</a></h3>
+              <p>天氣漸冷，餐桌漸暖。找個時間，約上想念的人，來水里好好吃一頓飯吧。</p>
+              <a class="more" href="winter-private-dining.html"><span>閱讀文章</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card" data-category="餐敘拾光">
+            <a class="cover" href="one-table-one-night.html" aria-label="閱讀：一個餐期，只服務一組客人">
+              <img src="assets/one-table-one-night.webp" alt="機車貓店內客人相聚與主廚工作的畫面" loading="lazy">
+              <span class="tag">餐敘拾光</span>
+            </a>
+            <div class="cardcontent">
+              <time class="num" datetime="2026-10-16">2026.10.16</time>
+              <h3><a href="one-table-one-night.html">一個餐期，只服務一組客人</a></h3>
+              <p>我們想做的從來不只是一間讓人吃飽的餐廳，而是一個多年以後，你們還會笑著想起的地方。</p>
+              <a class="more" href="one-table-one-night.html"><span>閱讀文章</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="card" data-category="主廚故事">
+            <a class="cover" href="chef-story.html" aria-label="閱讀：從學徒到主廚，做自己喜歡的料理">
+              <img src="assets/chef-story.webp" alt="機車貓主廚為白色餐盤中的沙拉料理淋上醬汁" loading="lazy">
+              <span class="tag">主廚故事</span>
+            </a>
+            <div class="cardcontent">
+              <time class="num" datetime="2026-08-04">2026.08.04</time>
+              <h3><a href="chef-story.html">從學徒到主廚，做自己喜歡的料理</a></h3>
+              <p>當沒有人給你舞台的時候，那就自己搭一座。關於機車貓與料理的故事。</p>
+              <a class="more" href="chef-story.html"><span>閱讀文章</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <aside class="cta">
+      <div>
+        <span class="eyebrow">RESERVATION</span>
+        <h2>去預約</h2>
+        <p>晚間預約制無菜單料理・6～12 人・至少提前三天預約</p>
+      </div>
+      <a href="https://www.facebook.com/changehsi/">Facebook 私訊預約 ↗</a>
+    </aside>
+    <footer role="contentinfo">
+      <p class="footer-logo">機車貓<span>聯盟</span></p>
+      <p class="footer-tagline">無菜單料理 · Omakase Restaurant</p>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <address class="footer-info">
+        午間無菜單便當 11:00–14:00　│　晚間預約制無菜單料理 18:00–21:00<br>
+        　│　晚餐需提前 3 天 預約　│　<br>
+        <!-- 填入地址 -->　南投縣水里鄉民生路102號
+      </address>
+      <p class="footer-copy">© 2026 機車貓聯盟 All rights reserved.</p>
+    </footer>
+  </body>
+</html>
